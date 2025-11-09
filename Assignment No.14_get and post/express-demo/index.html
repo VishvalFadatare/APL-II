@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Express.js Request & Response Demo</title>
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      padding: 40px;
+    }
+    button {
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      padding: 12px 24px;
+      margin: 10px;
+      cursor: pointer;
+      border-radius: 6px;
+      font-size: 16px;
+    }
+    button:hover {
+      background-color: #45a049;
+    }
+    input {
+      padding: 10px;
+      margin: 10px;
+      font-size: 15px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Express.js Request and Response Demo</h1>
+
+  <form action="/getData" method="get">
+    <button type="submit">Send GET Request</button>
+  </form>
+
+  <form action="/postData" method="post">
+    <input type="text" name="name" placeholder="Enter your name" required>
+    <button type="submit">Send POST Request</button>
+  </form>
+</body>
+</html>
